@@ -32,9 +32,9 @@ conditional retention). See README.md for the verified breakdown.
 
 ## 2. Fill in as steps complete
 
-- Deployer g1 address: _TBD (create with `gnokey add taverntab-deploy`)_
-- Testnet deployment link: _TBD_
-- Public repo URL: _TBD_
+- Deployer g1 address: g1fg8pj5hejkpjufv5s0fh9tsgwh428ezwuwzfq4 (key `taverntab-deploy` created 2026-12-09 19:39 CST, encrypted keybase on this VM; seed phrase deliberately not printed, kept only inside the encrypted keybase)
+- Testnet deployment link: https://latest.testnets.gno.land/r/g1fg8pj5hejkpjufv5s0fh9tsgwh428ezwuwzfq4/taverntab (deployed 2026-12-09 19:59 CST, tx +4ZbbiaLECFuGGnmwnjt8+Ces1utbLtqTLgg986qPiM=, height 1734126, gas used 20,272,430; gnoweb page 200 verified)
+- Public repo URL: https://github.com/dyqdiandian-create/taverntab (public, pushed 2026-12-09 19:32 CST, commit 9352e27)
 - Demo video URL: _TBD_
 - DoraHacks BUIDL URL: _TBD_
 - Submitted at (UTC): _TBD_

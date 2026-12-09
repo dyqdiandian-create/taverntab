@@ -151,9 +151,8 @@ Gnome Tavern rules; this disclosure is included for transparency.
 ## Status (2026-12-09)
 
 - [x] Realm written, tested locally (`gno test` 4/4 PASS, `gno lint` 0 issues)
-- [ ] Testnet deployment — **blocked**: faucet needs a human-solved
-      hCaptcha in a browser (see `SUBMISSION.md`)
-- [ ] Public GitHub repo push — needs the user's GitHub account
+- [x] Testnet deployment — done 2026-12-09 19:59 CST: https://latest.testnets.gno.land/r/g1fg8pj5hejkpjufv5s0fh9tsgwh428ezwuwzfq4/taverntab (tx +4ZbbiaLECFuGGnmwnjt8+Ces1utbLtqTLgg986qPiM=, height 1734126; gas-wanted 22,000,000, gas-fee 30,000ugnot; balance left 99.97 GNOT). Deploy notes: stock gnokey ignores proxy env (custom DialContext dials direct) — used patched binary ~/workspace/tools/gnokey-patched (proxy-aware transport); faucet 100 GNOT verified on-chain before deploy.
+- [x] Public GitHub repo push — done 2026-12-09 19:32 CST: https://github.com/dyqdiandian-create/taverntab (public, commit 9352e27)
 - [ ] Demo video — needs a live deployment to record
 - [ ] DoraHacks submission — needs the deployment link + repo + video
 
